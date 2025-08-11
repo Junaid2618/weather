@@ -1,0 +1,110 @@
+*{
+    margin:  0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    padding: 10px 20px;
+    font-size: 30px;
+    background-color: #4A9782;
+    text-align: center;
+}
+
+.inputContainer{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+.inputCard{
+border: 1px solid gray;
+padding: 15px 10px;
+border-radius: 5px;
+display: flex;
+width: 35%;
+flex-direction: column;
+}
+
+input{
+
+padding: 15px 15px;
+width: 100%;
+border-radius: 6px;
+border: 1px solid gray;
+
+}
+
+button{
+    width: 100%;
+    padding: 15px 15px;
+    margin: 10px 0px;
+    background-color: #004030;
+  
+    border: none;
+    font-size: 18px;
+    font: 800;
+    border-radius: 5px;
+}
+
+.rightclass{
+    height: 50%;
+    width: 50%;
+    border: 2px solid red;
+}
+
+
+.leftclass{
+    height: 50%;
+    width: 50%;
+    border: 2px solid red;
+}
+
+
+.container{
+
+border: 1px solid gray;
+width: 35%;
+border-radius: 5px;
+margin: 15px 0px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 20px 10px;
+display: none;
+
+
+h1{
+    font-size: 40px;
+    font: bolder;
+}
+
+h2{
+    font: bold;
+}
+}
+
+p{
+    text-align: center;
+    font-size: 20px;
+    font-family: 900;
+    color: gray;
+    font: bold;
+}
+
+.clock{
+display: block;
+border: 1px solid gray;
+width: 35%;
+border-radius: 5px;
+margin: 15px 0px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 20px 10px;
+}
+
